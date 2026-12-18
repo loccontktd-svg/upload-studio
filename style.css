@@ -1,0 +1,5 @@
+body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:780px;margin:0 auto;padding:32px 20px 60px;color:#1d2330;line-height:1.6;background:#fafbfc}
+h1{font-size:1.9rem;margin-bottom:.2rem}h2{font-size:1.15rem;margin-top:2rem}
+.muted{color:#667085;font-size:.92rem}nav a{margin-right:16px;color:#1d6fe0;text-decoration:none}
+footer{margin-top:48px;border-top:1px solid #e4e7ec;padding-top:16px;color:#667085;font-size:.88rem}
+ul{padding-left:1.2rem}code{background:#eef1f5;padding:1px 5px;border-radius:4px}
